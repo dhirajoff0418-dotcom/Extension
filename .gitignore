@@ -1,0 +1,13 @@
+# Node / Vite
+node_modules/
+extension/node_modules/
+extension/dist/
+.vite/
+npm-debug.log*
+pnpm-debug.log*
+
+# Packaging / OS
+*.zip
+.env
+.DS_Store
+Thumbs.db

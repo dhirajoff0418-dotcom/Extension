@@ -1,0 +1,22 @@
+{
+  "name": "cleartext-extension",
+  "private": true,
+  "version": "0.2.0",
+  "description": "Fix grammar and rewrite selected text with built-in AI, OpenRouter sign-in, or your own API key.",
+  "type": "module",
+  "scripts": {
+    "build": "npm run build:options && npm run build:content && npm run build:sw",
+    "build:options": "vite build --config vite.config.js",
+    "build:content": "vite build --config vite.content.config.js",
+    "build:sw": "vite build --config vite.sw.config.js",
+    "test": "node --test tests/*.test.js"
+  },
+  "dependencies": {
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.4.1",
+    "vite": "^6.3.5"
+  }
+}

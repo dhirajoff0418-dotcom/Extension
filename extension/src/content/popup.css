@@ -1,0 +1,24 @@
+:host { all: initial; }
+* { box-sizing: border-box; }
+.ct-root { position: fixed; inset: 0; pointer-events: none; font: 14px/1.45 system-ui, -apple-system, "Segoe UI", sans-serif; color-scheme: light dark; }
+.ct-fab { pointer-events: auto; position: fixed; z-index: 2147483647; transform: translate(-50%, 8px); border: 1px solid #2457d6; background: #2457d6; color: #fff; border-radius: 999px; padding: 7px 12px; font: 600 13px system-ui, sans-serif; cursor: pointer; box-shadow: 0 8px 24px rgba(0,0,0,.25); }
+.ct-fab:hover { background: #1c46b3; }
+.ct-popup { pointer-events: auto; position: fixed; z-index: 2147483647; width: min(380px, calc(100vw - 24px)); max-height: calc(100vh - 24px); overflow: auto; background: #fff; color: #1d2433; border: 1px solid #dde2ea; border-radius: 14px; box-shadow: 0 18px 50px rgba(10,16,30,.28); padding: 14px; }
+.ct-popup h2 { margin: 0 0 8px; font-size: 14px; }
+.ct-actions { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 10px; }
+.ct-actions button, .ct-footer button { border: 1px solid #c4ccd9; background: #fff; color: #1d2433; border-radius: 999px; padding: 6px 10px; font: 600 12.5px system-ui, sans-serif; cursor: pointer; }
+.ct-actions button:hover:not(:disabled), .ct-footer button:hover:not(:disabled) { border-color: #2457d6; color: #2457d6; }
+.ct-actions button:disabled, .ct-footer button:disabled { opacity: .5; cursor: wait; }
+.ct-result { width: 100%; min-height: 88px; resize: vertical; border: 1px solid #c4ccd9; border-radius: 10px; padding: 9px 10px; font: 14px/1.5 system-ui, sans-serif; background: #f8fafc; color: #1d2433; }
+.ct-msg { margin: 8px 0; font-size: 13px; color: #5d6678; }
+.ct-msg.error { color: #b42318; }
+.ct-footer { display: flex; gap: 8px; justify-content: flex-end; margin-top: 10px; }
+.ct-primary { background: #2457d6 !important; border-color: #2457d6 !important; color: #fff !important; }
+.ct-close { position: absolute; top: 8px; right: 10px; border: 0; background: transparent; font-size: 16px; cursor: pointer; color: #5d6678; }
+@media (prefers-color-scheme: dark) {
+  .ct-popup { background: #1a1f29; color: #e8ecf4; border-color: #2b3341; }
+  .ct-actions button, .ct-footer button { background: #141922; color: #e8ecf4; border-color: #3b4557; }
+  .ct-result { background: #141922; color: #e8ecf4; border-color: #3b4557; }
+  .ct-msg { color: #a1acbd; } .ct-msg.error { color: #ff8d84; }
+  .ct-primary { background: #6c9bff !important; border-color: #6c9bff !important; color: #0c1220 !important; }
+}
